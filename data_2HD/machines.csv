@@ -1,0 +1,3 @@
+machine_id,removal_hours,installation_hours,setup_cost_per_hour,last_pm_end_hour,initial_tool_id,initial_part_id
+M1,1,2,50,-400,T1,P1
+M2,1.5,2.5,60,-420,T3,P4

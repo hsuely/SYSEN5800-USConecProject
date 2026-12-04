@@ -1,0 +1,6 @@
+tool_id,standard_threshold_shots,higher_threshold_shots,initial_standard_shots,initial_higher_shots,standard_pm_hours,higher_pm_hours
+T1,150000,600000,0,0,4,12
+T2,150000,600000,0,0,4,12
+T3,150000,600000,0,0,4,12
+T4,150000,600000,0,0,4,12
+T5,150000,600000,0,0,4,12

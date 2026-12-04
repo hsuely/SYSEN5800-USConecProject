@@ -1,0 +1,10 @@
+tool_id,part_id,units_per_hour
+T1,P1,640
+T1,P2,420
+T2,P3,360
+T2,P1,510
+T3,P5,780
+T3,P6,460
+T4,P5,600
+T5,P4,280
+T5,P3,300
