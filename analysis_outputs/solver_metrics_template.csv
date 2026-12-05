@@ -1,0 +1,7 @@
+,Termination condition,Objective value,Best bound,Relative gap (%),Runtime (s),Setup cost,Holding cost,Backlog cost,SS shortfall cost,Maintenance cost
+3M standard,,,,,,,,,,
+3M high demand,,,,,,,,,,
+"3M high demand, SS 0.50",,,,,,,,,,
+2M baseline,,,,,,,,,,
+2M extended,,,,,,,,,,
+3M extended,,,,,,,,,,

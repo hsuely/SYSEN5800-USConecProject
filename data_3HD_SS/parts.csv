@@ -1,0 +1,7 @@
+part_id,initial_inventory,initial_backlog,safety_stock,holding_cost,backlog_penalty,ss_penalty,terminal_backlog_penalty,terminal_ss_penalty
+P1,22400,0,11200,0.012,10,1,20,2
+P2,2300,0,1150,0.018,10,1,20,2
+P3,13000,0,6500,0.009,10,1,20,2
+P4,1600,0,800,0.015,10,1,20,2
+P5,27200,0,13600,0.021,10,1,20,2
+P6,2600,0,1300,0.011,10,1,20,2

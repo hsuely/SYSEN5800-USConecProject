@@ -1,0 +1,18 @@
+,reference,treatment,absolute_change,percent_change
+Machines,2.0,2.0,0.0,0.0
+Available production slots,16.0,24.0,8.0,50.0
+Active production slots,13.0,22.0,9.0,69.23076923076923
+Production hours,4800.0,4800.119999998525,0.11999999852469045,0.0024999999692643846
+Calendar utilization (%),55.248618784530386,55.24999999998302,0.0013812154526320342,0.0024999999692639817
+Setup events,4.0,6.0,2.0,50.0
+Tool installations represented by a,4.0,7.0,3.0,75.0
+Tool transfers,1.0,0.0,-1.0,-100.0
+Tool removals,2.0,5.0,3.0,150.0
+Inventory (unit-months),4799.999999999993,75611.99999984253,70811.99999984255,1475.249999996722
+Backlog (unit-months),0.0,0.0,0.0,
+Ending backlog (units),0.0,0.0,0.0,
+Peak monthly backlog (units),0.0,0.0,0.0,
+SS shortfall (unit-months),0.0,0.0,0.0,
+Ending inventory (units),799.9999999999982,811.9999998524927,11.999999852494511,1.4999999815618172
+Standard PM events,,4.0,,
+Higher-level PM events,,0.0,,

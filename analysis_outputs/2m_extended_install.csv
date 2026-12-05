@@ -1,0 +1,8 @@
+tool,installation,machine,value,previous_machine,transfer
+T1,1,M1,1.0,,False
+T1,2,M1,1.0,M1,False
+T1,3,M1,1.0,M1,False
+T2,1,M1,1.0,,False
+T2,2,M1,1.0,M1,False
+T3,1,M2,1.0,,False
+T3,2,M2,1.0,M2,False

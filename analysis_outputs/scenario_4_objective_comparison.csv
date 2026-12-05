@@ -1,0 +1,11 @@
+,Reference,Treatment,Difference,Change (%)
+Fixed Setup,250.0,345.0,95.0,38.0
+Adjustment,165.0,202.5,37.5,22.727272727272727
+Installation,250.0,550.0,300.0,120.0
+Removal,140.0,290.0,150.0,107.14285714285714
+Inventory Holding,95.99999999999986,1512.2399999968509,1416.239999996851,1475.249999996722
+Backlog Penalty,0.0,0.0,0.0,
+Safety Stock Penalty,0.0,0.0,0.0,
+Terminal Backlog Penalty,0.0,0.0,0.0,
+Terminal Safety Stock Penalty,0.0,0.0,0.0,
+Total Objective,900.9999999999999,2899.739999996851,1998.739999996851,221.83573806846294
